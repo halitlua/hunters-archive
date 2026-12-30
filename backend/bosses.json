@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Cleric Beast",
+    "location": "Central Yharnam"
+  },
+  {
+    "id": 2,
+    "name": "Father Gascoigne",
+    "location": "Central Yharnam"
+  },
+  {
+    "id": 3,
+    "name": "Blood-starved Beast",
+    "location": "Old Yharnam"
+  },
+  {
+    "id": 4,
+    "name": "Vicar Amelia",
+    "location": "Cathedral Ward"
+  },
+  {
+    "id": 5,
+    "name": "Shadow of Yharnam",
+    "location": "Forbidden Woods"
+  },
+  {
+    "id": 6,
+    "name": "Rom, the Vacuous Spider",
+    "location": "Moonside Lake"
+  },
+  {
+    "id": 7,
+    "name": "The One Reborn",
+    "location": "Yahar'gul, Unseen Village"
+  },
+  {
+    "id": 8,
+    "name": "Micolash, Host of the Nightmare",
+    "location": "Nightmare of Mensis"
+  },
+  {
+    "id": 9,
+    "name": "Mergo's Wet Nurse",
+    "location": "Nightmare of Mensis"
+  },
+  {
+    "id": 10,
+    "name": "Gehrman, the First Hunter",
+    "location": "Hunter's Dream"
+  },
+  {
+    "id": 11,
+    "name": "Moon Presence",
+    "location": "Hunter's Dream"
+  }
+]

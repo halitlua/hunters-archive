@@ -210,3 +210,12 @@
   padding: 24px;
 }
 
+.archive-nav {
+  display: flex;
+  gap: 20px;
+  padding: 16px;
+}
+
+.archive-nav .active {
+  color: #d4b483;
+}
